@@ -191,7 +191,6 @@ const CONTRIBUTORS = new Set([
   "jungwoo3490",
   "freshgiammi",
   "lukasedw",
-  "ViktorPontinen",
   "kevmo314",
 ]);
 
