@@ -37,17 +37,3 @@ features:
 </ul>
 
 </div>
-
-<div class="home-sponsor">
-
-### Sponsors
-
-<div class="home-sponsor-list">
-  <SponsorList />
-</div>
-
-Become a sponsor by supporting this project on [OpenCollective](https://opencollective.com/openapi-ts)!
-
-<a href="https://opencollective.com/openapi-ts/donate" class="donate" target="_blank"><img src="https://opencollective.com/openapi-ts/donate/button@2x.png?color=blue" width="300" /></a>
-
-</div>
